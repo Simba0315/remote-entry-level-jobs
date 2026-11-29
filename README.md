@@ -2,7 +2,7 @@
 
 Remote jobs for beginners and new grads at companies hiring now, read from employers' own career pages and checked every hour, so every listing is still open.
 
-**1,128 open right now · updated 2026-11-28.** The list below shows the 300 newest. Jobs come from
+**1,127 open right now · updated 2026-11-29.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/remote/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -11,11 +11,14 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
 | **Jerry.ai** | [Associate Counsel, Commercial & Regulatory (Growth-stage tech startup)](https://jobseveryhour.com/job/associate-counsel-commercial-regulatory-growth-stage-tech-st-jerry-ai-3/) | Toronto, Ontario · Remote | $105K - $150K | 2026-11-27 |
+| **The Global Talent Co** | [Junior Social Media & Marketing Specialist (German-Speaking)](https://jobseveryhour.com/job/junior-social-media-marketing-specialist-german-speaking-the-global-talent-co/) | Romania · Remote | — | 2026-11-27 |
+| **The Global Talent Co** | [Junior German-Speaking Influencer Marketing Specialist](https://jobseveryhour.com/job/junior-german-speaking-influencer-marketing-specialist-the-global-talent-co/) | Romania · Remote | — | 2026-11-27 |
 | **RWS** | [Associate Resource Coordinator](https://jobseveryhour.com/job/associate-resource-coordinator-rws-3/) | Remote, IN | — | 2026-11-27 |
 | **GoMining** | [Junior/Middle Bookkeeper (US Operations)](https://jobseveryhour.com/job/junior-middle-bookkeeper-us-operations-gomining/) | Brazil · Remote | — | 2026-11-27 |
 | **Valatam** | [Jr. Operations Assistant (Fully Remote, Bilingual)](https://jobseveryhour.com/job/jr-operations-assistant-fully-remote-bilingual-valatam/) | Ecuador · Remote | — | 2026-11-27 |
 | **Pfizer** | [Associate Manager, Medical Communications and Content Solutions (MCCS)](https://jobseveryhour.com/job/associate-manager-medical-communications-and-content-solutio-pfizer/) | India - Remote | — | 2026-11-27 |
 | **HireHawk** | [Associate Software Engineer (Remote), United States](https://jobseveryhour.com/job/associate-software-engineer-remote-united-states-hirehawk/) | Portland, Oregon, United States · Remote | $90K - $110K | 2026-11-27 |
+| **DoiT** | [Associate Forward Deployed Engineer - Delivery](https://jobseveryhour.com/job/associate-forward-deployed-engineer-delivery-doit/) | Remote Israel | — | 2026-11-26 |
 | **Skelar** | [Junior Motion Designer](https://jobseveryhour.com/job/junior-motion-designer-skelar/) | Ukraine, Remote | — | 2026-11-26 |
 | **RWS** | [Project Manager junior](https://jobseveryhour.com/job/project-manager-junior-rws/) | Remote, CO | — | 2026-11-26 |
 | **RWS** | [Associate Project Manager - Translation & Localization Industry](https://jobseveryhour.com/job/associate-project-manager-rws-2/) | Medllín, CO; Remote, CO | — | 2026-11-26 |
@@ -307,9 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-51/) | Salt Lake City, Utah, United States · Remote | $50K - $75K | 2026-11-19 |
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-52/) | Montpelier, Vermont, United States · Remote | $50K - $75K | 2026-11-19 |
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-53/) | Richmond, Virginia, United States · Remote | $50K - $75K | 2026-11-19 |
-| **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-54/) | Seattle, Washington, United States · Remote | $50K - $75K | 2026-11-19 |
-| **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-55/) | Charleston, West Virginia, United States · Remote | $50K - $75K | 2026-11-19 |
-| **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-56/) | Milwaukee, Wisconsin, United States · Remote | $50K - $75K | 2026-11-19 |
 
 ## More
 
