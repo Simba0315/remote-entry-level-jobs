@@ -2,7 +2,7 @@
 
 Remote jobs for beginners and new grads at companies hiring now, read from employers' own career pages and checked every hour, so every listing is still open.
 
-**1,086 open right now · updated 2026-12-05.** The list below shows the 300 newest. Jobs come from
+**1,084 open right now · updated 2026-12-05.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/remote/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -12,9 +12,11 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | --- | --- | --- | --- | --- |
 | **Stellar Health** | [Associate Account Executive](https://jobseveryhour.com/job/associate-account-executive-stellar-health/) | Remote | $65K - $85K | 2026-12-04 |
 | **Two Chairs** | [Associate People Business Partner](https://jobseveryhour.com/job/associate-people-business-partner-two-chairs/) | Remote, United States | $82K - $95K | 2026-12-04 |
+| **Dudek** | [As-Needed Field Biologist - Junior Botanist](https://jobseveryhour.com/job/as-needed-field-biologist-junior-botanist-dudek-2/) | California, United States · Remote | $25 - $30 an hour | 2026-12-04 |
 | **Enveritas** | [Junior Data Analyst – Latin America](https://jobseveryhour.com/job/junior-data-analyst-latin-america-enveritas/) | Global - Remote Work | — | 2026-12-03 |
 | **Valatam** | [Jr. Operations Assistant (Fully Remote, Bilingual)](https://jobseveryhour.com/job/jr-operations-assistant-fully-remote-bilingual-valatam/) | Ecuador · Remote | — | 2026-12-04 |
 | **Xcellent Technology Solutions** | [GIS Specialist - Entry Level](https://jobseveryhour.com/job/gis-specialist-entry-level-xcellent-technology-solutions/) | Remote | $38K - $40K | 2026-12-04 |
+| **BerryDunn** | [Junior Salesforce Administrator](https://jobseveryhour.com/job/junior-salesforce-administrator-berrydunn/) | Remote, US | $65K - $75K | 2026-12-04 |
 | **Cardless** | [Customer Support Team Member (New Grad)](https://jobseveryhour.com/job/customer-support-team-member-new-grad-cardless/) | Remote (USA) | $28 an hour | 2026-12-03 |
 | **Everai** | [Junior Performance Marketer (Remote - Ukraine)](https://jobseveryhour.com/job/junior-performance-marketer-remote-ukraine-everai/) | Ukraine · Remote | €37K - €47K | 2026-12-03 |
 | **Everai** | [Junior Performance Marketer (Remote - Greece)](https://jobseveryhour.com/job/junior-performance-marketer-remote-greece-everai/) | Greece · Remote | €37K - €47K | 2026-12-03 |
@@ -42,7 +44,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Ai2iO** | [Associate Governance, Risk, and Compliance (GRC) Analyst](https://jobseveryhour.com/job/associate-governance-risk-and-compliance-grc-analyst-ai2io/) | Remote (United States) | $79K - $98K | 2026-12-02 |
 | **Allwyn Corp** | [Junior Accountant](https://jobseveryhour.com/job/junior-accountant-allwyn-corp/) | Allwyn US - Remote | — | 2026-12-02 |
 | **3e** | [Associate Consultant - Regulatory Intelligence](https://jobseveryhour.com/job/associate-consultant-regulatory-intelligence-3e/) | Remote, UK | — | 2026-12-02 |
-| **Cotiviti** | [Associate Software Engineer](https://jobseveryhour.com/job/associate-software-engineer-cotiviti/) | Remote, US | $77K - $92K | 2026-12-02 |
 | **LawVu** | [Junior Systems Engineer](https://jobseveryhour.com/job/junior-systems-engineer-lawvu/) | Wellington, New Zealand (Onsite); Auckland New Zealand (Remote); Tauranga, New Zealand (Onsite) | — | 2026-12-01 |
 | **Ishpi Information Technologies** | [Junior Systems Administrator (remote)](https://jobseveryhour.com/job/junior-systems-administrator-remote-ishpi-information-technologies/) | United States · Remote | $75K - $80K | 2026-12-02 |
 | **REVGEN** | [Entry Level Sales Development Rep - Remote](https://jobseveryhour.com/job/entry-level-sales-development-rep-remote-revgen-2/) | North Carolina, United States · Remote | $42K | 2026-12-02 |
@@ -92,7 +93,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **DoiT** | [Associate Forward Deployed Engineer - Delivery](https://jobseveryhour.com/job/associate-forward-deployed-engineer-delivery-doit/) | Remote Israel | — | 2026-11-26 |
 | **Skelar** | [Junior Motion Designer](https://jobseveryhour.com/job/junior-motion-designer-skelar/) | Ukraine, Remote | — | 2026-11-26 |
 | **RWS** | [Project Manager junior](https://jobseveryhour.com/job/project-manager-junior-rws/) | Remote, CO | — | 2026-11-26 |
-| **RWS** | [Associate Project Manager - Translation & Localization Industry](https://jobseveryhour.com/job/associate-project-manager-rws-2/) | Medllín, CO; Remote, CO | — | 2026-11-26 |
 | **Hall & Evans** | [Associate/Counsel - Civil Litigation, Wyoming - Remote](https://jobseveryhour.com/job/associate-counsel-civil-litigation-wyoming-remote-hall-evans/) | Laramie, WY, USA · Remote | — | 2026-11-25 |
 | **Danaher** | [Associate Field Service Engineer Belgium & Luxembourg (d/f/m)](https://jobseveryhour.com/job/associate-field-service-engineer-belgium-luxembourg-d-f-m-danaher/) | BEL - Remote; Turnhout, Belgium; Brussels, Belgium | — | 2026-11-26 |
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-106/) | Tuscaloosa, Alabama, United States · Remote | $50K - $75K | 2026-11-26 |
