@@ -2,7 +2,7 @@
 
 Remote jobs for beginners and new grads at companies hiring now, read from employers' own career pages and checked every hour, so every listing is still open.
 
-**1,081 open right now · updated 2026-12-06.** The list below shows the 300 newest. Jobs come from
+**1,081 open right now · updated 2026-12-07.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/remote/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Gorgias** | [Associate Event Specialist](https://jobseveryhour.com/job/associate-event-specialist-gorgias/) | London · Remote | £51K - £56K | 2026-12-06 |
 | **Crum & Forster** | [Associate Underwriter, Small Business Construction, (2 positions), Remote](https://jobseveryhour.com/job/associate-underwriter-small-business-construction-2-position-crum-forster/) | McKinney, TX, US · Remote | — | 2026-12-05 |
 | **Stellar Health** | [Associate Account Executive](https://jobseveryhour.com/job/associate-account-executive-stellar-health/) | Remote | $65K - $85K | 2026-12-04 |
 | **Two Chairs** | [Associate People Business Partner](https://jobseveryhour.com/job/associate-people-business-partner-two-chairs/) | Remote, United States | $82K - $95K | 2026-12-04 |
@@ -144,7 +145,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **3e** | [Associate Regulatory Consultant - Hazard Communication](https://jobseveryhour.com/job/associate-regulatory-consultant-hazard-communication-3e/) | Remote, Türkiye | — | 2026-11-25 |
 | **Ncontracts** | [Associate Risk Analyst](https://jobseveryhour.com/job/associate-risk-analyst-ncontracts/) | Remote | $50K - $60K | 2026-11-25 |
 | **Fleetio** | [Associate Customer Support Specialist](https://jobseveryhour.com/job/associate-customer-support-specialist-fleetio/) | Remote - USA, CAN | — | 2026-11-25 |
-| **Gorgias** | [Associate Event Specialist](https://jobseveryhour.com/job/associate-event-specialist-gorgias/) | London · Remote | £51K - £56K | 2026-11-25 |
 | **Sonatype** | [Associate Sales Engineer (Japanese speaking)](https://jobseveryhour.com/job/associate-sales-engineer-sonatype/) | Singapore - Remote | — | 2026-11-25 |
 | **BrightSpring Health Services** | [Junior Marketing Project Coordinator](https://jobseveryhour.com/job/junior-marketing-project-coordinator-brightspring-health-services/) | LOUISVILLE, KY, US · Remote | — | 2026-11-25 |
 | **CrowdStrike** | [Associate Analyst, Falcon Complete (アソシエイトセキュリティアナリスト、リモート可) (Remote, JPN)](https://jobseveryhour.com/job/associate-analyst-falcon-complete-remote-crowdstrike/) | Japan - Remote, Tokyo; Japan - Remote, Nagoya; Japan - Remote, Osaka | — | 2026-11-25 |
