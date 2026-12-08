@@ -2,7 +2,7 @@
 
 Remote jobs for beginners and new grads at companies hiring now, read from employers' own career pages and checked every hour, so every listing is still open.
 
-**1,068 open right now · updated 2026-12-08.** The list below shows the 300 newest. Jobs come from
+**1,025 open right now · updated 2026-12-08.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/remote/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,8 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **GuidePoint Security** | [Associate Application Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC)](https://jobseveryhour.com/job/associate-application-security-engineer-mid-atlantic-region-guidepoint-security/) | Remote | — | 2026-12-07 |
+| **Valatam** | [Jr. Operations Assistant (Fully Remote, Bilingual)](https://jobseveryhour.com/job/jr-operations-assistant-fully-remote-bilingual-valatam/) | Ecuador · Remote | — | 2026-12-08 |
 | **Palmetto Clean Technology** | [Associate TA Partner](https://jobseveryhour.com/job/associate-ta-partner-palmetto-clean-technology/) | Remote - Philippines | — | 2026-12-07 |
 | **Oscar Health** | [Associate, Risk Adjustment Auditor](https://jobseveryhour.com/job/associate-risk-adjustment-auditor-1-oscar-health/) | Remote | $92K - $121K | 2026-12-07 |
 | **Gorgias** | [Associate Event Specialist](https://jobseveryhour.com/job/associate-event-specialist-gorgias/) | London · Remote | £51K - £56K | 2026-12-06 |
@@ -89,6 +91,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **The Jackson Laboratory's** | [Associate Project Manager - Data Governance](https://jobseveryhour.com/job/associate-project-manager-data-governance-the-jackson-laboratory-s/) | Farmington, Connecticut; Remote; Gainesville, Florida | $80K - $116K | 2026-11-30 |
 | **ZOLL Medical** | [Associate Territory Manager - Bethlehem, PA](https://jobseveryhour.com/job/associate-territory-manager-bethlehem-pa-zoll-medical/) | Bethlehem, PA · Remote | $95K | 2026-11-30 |
 | **ZOLL Medical** | [Associate Territory Manager - Oklahoma City](https://jobseveryhour.com/job/associate-territory-manager-oklahoma-city-zoll-medical/) | Oklahoma City, OK · Remote | $95K | 2026-11-30 |
+| **TD Bank** | [Associate Banker II (Tequesta) - 20 Hours](https://jobseveryhour.com/job/associate-banker-ii-tequesta-20-hours-td-bank/) | Tequesta, Florida · Remote | $22 - $27.75 an hour | 2026-11-30 |
 | **Medtronic** | [Associate Clinical Specialist, Peripheral Nerve Stimulation (PNS) - Chicago, IL](https://jobseveryhour.com/job/associate-clinical-specialist-peripheral-nerve-stimulation-p-medtronic/) | Chicago, Illinois, United States of America · Remote | — | 2026-11-30 |
 | **QS Quacquarelli Symonds** | [Associate Manager, Recruitment & Admissions](https://jobseveryhour.com/job/associate-manager-recruitment-admissions-qs-quacquarelli-symonds/) | India · Remote | — | 2026-11-30 |
 | **Northrop Grumman** | [Associate Supply Chain Planning Specialist](https://jobseveryhour.com/job/associate-supply-chain-planning-specialist-northrop-grumman/) | United States-Remote | $59K - $88K | 2026-11-30 |
@@ -307,9 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Wonder** | [Associate, Regional Marketing](https://jobseveryhour.com/job/associate-regional-marketing-wonder/) | Boston; Remote - Pennsylvania Tier 2 | $68K - $81K | 2026-11-20 |
 | **Valnet** | [Junior Editor](https://jobseveryhour.com/job/junior-editor-valnet/) | Remote | — |  |
 | **Valnet** | [Junior Editor - Military.com](https://jobseveryhour.com/job/junior-editor-military-com-valnet/) | Remote | — |  |
-| **Touch Support** | [Junior IT Support Specialist](https://jobseveryhour.com/job/junior-it-support-specialist-touch-support-6/) | Remote | — |  |
-| **CrackaJack Digital Solutions** | [Associate Product Manager](https://jobseveryhour.com/job/associate-product-manager-crackajack-digital-solutions/) | Remote | — |  |
-| **Sanhua International** | [Junior Account Manager - Residential](https://jobseveryhour.com/job/junior-account-manager-residential-sanhua-international/) | Remote | — |  |
 
 ## More
 
