@@ -2,7 +2,7 @@
 
 Remote jobs for beginners and new grads at companies hiring now, read from employers' own career pages and checked every hour, so every listing is still open.
 
-**1,032 open right now · updated 2026-12-13.** The list below shows the 300 newest. Jobs come from
+**1,034 open right now · updated 2026-12-13.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/remote/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **WorkMotion** | [Jr CS Account Manager (German Speaker)](https://jobseveryhour.com/job/jr-cs-account-manager-german-speaker-workmotion/) | Egypt · Remote | €30K | 2026-12-13 |
 | **DOXA** | [Junior Financial Analyst](https://jobseveryhour.com/job/junior-financial-analyst-doxa/) | Fort Wayne, IN, USA · Remote | — | 2026-12-11 |
 | **SupplyHouse.com** | [Junior Accountant](https://jobseveryhour.com/job/junior-accountant-supplyhouse-com/) | Remote, Remote, Philippines | — | 2026-12-11 |
 | **SupplyHouse.com** | [Junior Accountant](https://jobseveryhour.com/job/junior-accountant-supplyhouse-com-2/) | Remote, Remote, United States | $64K - $80K | 2026-12-11 |
@@ -44,6 +45,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Centroid Systems** | [Junior Salesforce Administrator](https://jobseveryhour.com/job/junior-salesforce-administrator-centroid-systems/) | Troy, MI · Remote | — | 2026-12-10 |
 | **Toolbox OTT** | [JR. Streaming Operations Analyst-Remote](https://jobseveryhour.com/job/jr-streaming-operations-analyst-remote-toolbox-ott/) | Remote | — | 2026-12-10 |
 | **Toolbox OTT** | [JR. Technical Operations Analyst](https://jobseveryhour.com/job/jr-technical-operations-analyst-toolbox-ott/) | Remote | — | 2026-12-10 |
+| **Workiva** | [Associate Account Executive - Corporate Commercial Expansions](https://jobseveryhour.com/job/associate-account-executive-corporate-commercial-expansions-workiva/) | USA - Remote | — | 2026-12-10 |
 | **Loancrate** | [Junior Recruiter](https://jobseveryhour.com/job/junior-recruiter-loancrate/) | United States · Remote | $80K - $100K | 2026-12-09 |
 | **Mile Two** | [Associate Cognitive Systems Engineer](https://jobseveryhour.com/job/associate-cognitive-systems-engineer-contingent-position-mile-two/) | Dayton, OH, USA · Remote | — | 2026-12-09 |
 | **Momentum Life Sciences** | [Associate Project Manager (Remote)](https://jobseveryhour.com/job/associate-project-manager-remote-momentum-life-sciences/) | Remote | $60K - $70K | 2026-12-09 |
@@ -308,8 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-4/) | Quezon City, Philippines · Remote | $800 - $1,200 a month |  |
 | **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-5/) | Iloilo City, Philippines · Remote | $800 - $1,200 a month |  |
 | **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-6/) | Pampanga, Philippines · Remote | $800 - $1,200 a month |  |
-| **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-7/) | Puerto Princesa, Philippines · Remote | $800 - $1,200 a month |  |
-| **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-8/) | Los Baños, Philippines · Remote | $800 - $1,200 a month |  |
 
 ## More
 
