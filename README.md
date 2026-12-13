@@ -2,7 +2,7 @@
 
 Remote jobs for beginners and new grads at companies hiring now, read from employers' own career pages and checked every hour, so every listing is still open.
 
-**1,029 open right now · updated 2026-12-12.** The list below shows the 300 newest. Jobs come from
+**1,032 open right now · updated 2026-12-13.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/remote/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -13,6 +13,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **DOXA** | [Junior Financial Analyst](https://jobseveryhour.com/job/junior-financial-analyst-doxa/) | Fort Wayne, IN, USA · Remote | — | 2026-12-11 |
 | **SupplyHouse.com** | [Junior Accountant](https://jobseveryhour.com/job/junior-accountant-supplyhouse-com/) | Remote, Remote, Philippines | — | 2026-12-11 |
 | **SupplyHouse.com** | [Junior Accountant](https://jobseveryhour.com/job/junior-accountant-supplyhouse-com-2/) | Remote, Remote, United States | $64K - $80K | 2026-12-11 |
+| **Bravehealth** | [Associate Therapist (LMSW & LAPC) - Remote](https://jobseveryhour.com/job/associate-therapist-lmsw-lapc-remote-bravehealth-2/) | Georgia · Remote | $60K - $63K | 2026-12-11 |
 | **Oscar Health** | [Associate, Risk Adjustment Auditor](https://jobseveryhour.com/job/associate-risk-adjustment-auditor-oscar-health/) | Remote | $92K - $121K | 2026-12-11 |
 | **Adaptive Biotechnologies** | [Associate Client Manager](https://jobseveryhour.com/job/associate-client-manager-adaptive-biotechnologies/) | Remote (WFH) | $80K - $120K | 2026-12-10 |
 | **Crum & Forster** | [Associate Underwriter, Small Business Construction, (2 positions), Remote](https://jobseveryhour.com/job/associate-underwriter-small-business-construction-2-position-crum-forster/) | McKinney, TX, US · Remote | — | 2026-12-11 |
@@ -26,7 +27,9 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Truelogic** | [Junior Back-End Engineer - Management Solutions (LATAM)](https://jobseveryhour.com/job/junior-back-end-engineer-management-solutions-latam-truelogic/) | LatAm · Remote | — | 2026-12-10 |
 | **LatamCent** | [Junior Sanctions Compliance Analyst](https://jobseveryhour.com/job/junior-sanctions-compliance-analyst-latamcent/) | Mexico · Remote | — | 2026-12-10 |
 | **Metro Vein Centers** | [Associate Recruiter](https://jobseveryhour.com/job/associate-recruiter-metro-vein-centers/) | US Remote | — | 2026-12-10 |
+| **Navitus Health Solutions** | [Associate Product Manager](https://jobseveryhour.com/job/associate-product-manager-navitus-health-solutions/) | United States · Remote | $64K | 2026-12-10 |
 | **Aspirion** | [Associate Product Manager](https://jobseveryhour.com/job/associate-product-manager-aspirion/) | Columbus, GA, USA · Remote | $91K - $137K | 2026-12-09 |
+| **United Talent Agency** | [Associate, Client Accounting (News & Broadcasting)](https://jobseveryhour.com/job/associate-client-accounting-united-talent-agency/) | New York, NY · Remote | $72K - $75K | 2026-12-10 |
 | **HealthVerity** | [Associate Account Executive, Commercial Accounts](https://jobseveryhour.com/job/associate-account-executive-commercial-accounts-healthverity/) | Remote | $75K - $95K | 2026-12-09 |
 | **Kreato Global** | [Entry-Level Cantonese-English Interpreter](https://jobseveryhour.com/job/cantonese-english-interpreter-kreato-global/) | Remote | $9 an hour | 2026-12-10 |
 | **Kreato Global** | [Entry-Level Cantonese-English Interpreter](https://jobseveryhour.com/job/cantonese-english-interpreter-kreato-global-2/) | Remote | $7 an hour | 2026-12-10 |
@@ -39,6 +42,8 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Touch Support** | [Junior IT Support Specialist](https://jobseveryhour.com/job/junior-it-support-specialist-touch-support-8/) | Remote | — | 2026-12-10 |
 | **Uphold** | [Junior Case Analyst](https://jobseveryhour.com/job/junior-case-analyst-uphold/) | Tampa, Florida, United States · Remote | $56K - $63K | 2026-12-10 |
 | **Centroid Systems** | [Junior Salesforce Administrator](https://jobseveryhour.com/job/junior-salesforce-administrator-centroid-systems/) | Troy, MI · Remote | — | 2026-12-10 |
+| **Toolbox OTT** | [JR. Streaming Operations Analyst-Remote](https://jobseveryhour.com/job/jr-streaming-operations-analyst-remote-toolbox-ott/) | Remote | — | 2026-12-10 |
+| **Toolbox OTT** | [JR. Technical Operations Analyst](https://jobseveryhour.com/job/jr-technical-operations-analyst-toolbox-ott/) | Remote | — | 2026-12-10 |
 | **Loancrate** | [Junior Recruiter](https://jobseveryhour.com/job/junior-recruiter-loancrate/) | United States · Remote | $80K - $100K | 2026-12-09 |
 | **Mile Two** | [Associate Cognitive Systems Engineer](https://jobseveryhour.com/job/associate-cognitive-systems-engineer-contingent-position-mile-two/) | Dayton, OH, USA · Remote | — | 2026-12-09 |
 | **Momentum Life Sciences** | [Associate Project Manager (Remote)](https://jobseveryhour.com/job/associate-project-manager-remote-momentum-life-sciences/) | Remote | $60K - $70K | 2026-12-09 |
@@ -305,11 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-6/) | Pampanga, Philippines · Remote | $800 - $1,200 a month |  |
 | **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-7/) | Puerto Princesa, Philippines · Remote | $800 - $1,200 a month |  |
 | **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-8/) | Los Baños, Philippines · Remote | $800 - $1,200 a month |  |
-| **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-9/) | Belgrade, Serbia · Remote | $800 - $1,200 a month |  |
-| **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-10/) | Tbilisi, Georgia · Remote | $800 - $1,200 a month |  |
-| **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-11/) | Cairo, Egypt · Remote | $800 - $1,200 a month |  |
-| **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-12/) | Iloilo City, Philippines · Remote | $800 - $1,200 a month |  |
-| **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-13/) | Baguio, Philippines · Remote | $800 - $1,200 a month |  |
 
 ## More
 
