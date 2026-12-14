@@ -2,7 +2,7 @@
 
 Remote jobs for beginners and new grads at companies hiring now, read from employers' own career pages and checked every hour, so every listing is still open.
 
-**1,034 open right now · updated 2026-12-13.** The list below shows the 300 newest. Jobs come from
+**1,033 open right now · updated 2026-12-14.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/remote/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,14 +10,17 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Trusting Social & Kompato AI** | [Associate Manager - Data Analytics](https://jobseveryhour.com/job/associate-manager-data-analytics-trusting-social-kompato-ai/) | Taguig · Remote | — |  |
 | **WorkMotion** | [Jr CS Account Manager (German Speaker)](https://jobseveryhour.com/job/jr-cs-account-manager-german-speaker-workmotion/) | Egypt · Remote | €30K | 2026-12-13 |
+| **Crum & Forster** | [Associate Underwriter, Small Business Construction, (2 positions), Remote](https://jobseveryhour.com/job/associate-underwriter-small-business-construction-2-position-crum-forster/) | McKinney, TX, US · Remote | — | 2026-12-13 |
 | **DOXA** | [Junior Financial Analyst](https://jobseveryhour.com/job/junior-financial-analyst-doxa/) | Fort Wayne, IN, USA · Remote | — | 2026-12-11 |
 | **SupplyHouse.com** | [Junior Accountant](https://jobseveryhour.com/job/junior-accountant-supplyhouse-com/) | Remote, Remote, Philippines | — | 2026-12-11 |
 | **SupplyHouse.com** | [Junior Accountant](https://jobseveryhour.com/job/junior-accountant-supplyhouse-com-2/) | Remote, Remote, United States | $64K - $80K | 2026-12-11 |
 | **Bravehealth** | [Associate Therapist (LMSW & LAPC) - Remote](https://jobseveryhour.com/job/associate-therapist-lmsw-lapc-remote-bravehealth-2/) | Georgia · Remote | $60K - $63K | 2026-12-11 |
 | **Oscar Health** | [Associate, Risk Adjustment Auditor](https://jobseveryhour.com/job/associate-risk-adjustment-auditor-oscar-health/) | Remote | $92K - $121K | 2026-12-11 |
+| **MRO** | [Associate Salesforce Administrator](https://jobseveryhour.com/job/associate-salesforce-administrator-mro/) | Remote, US | $30 - $40 an hour | 2026-12-11 |
 | **Adaptive Biotechnologies** | [Associate Client Manager](https://jobseveryhour.com/job/associate-client-manager-adaptive-biotechnologies/) | Remote (WFH) | $80K - $120K | 2026-12-10 |
-| **Crum & Forster** | [Associate Underwriter, Small Business Construction, (2 positions), Remote](https://jobseveryhour.com/job/associate-underwriter-small-business-construction-2-position-crum-forster/) | McKinney, TX, US · Remote | — | 2026-12-11 |
+| **Legal** | [Associate Product Manager, AI Care](https://jobseveryhour.com/job/associate-product-manager-ai-care-legal/) | Remote, United States | $60K - $80K | 2026-12-11 |
 | **Olsson** | [Associate Structural Engineer-Federal Engineering and Design](https://jobseveryhour.com/job/associate-structural-engineer-federal-engineering-and-design-olsson/) | Remote | — | 2026-12-10 |
 | **Ethos Life** | [Associate Annuity Agent](https://jobseveryhour.com/job/associate-annuity-agent-ethos-life/) | Remote US | $70 an hour | 2026-12-10 |
 | **Ensono** | [Associate Mainframe Systems Programmer - Network](https://jobseveryhour.com/job/associate-mainframe-systems-programmer-network-ensono/) | Remote - United States | $68K - $97K | 2026-12-10 |
@@ -193,7 +196,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **3e** | [Associate Regulatory Consultant - Hazard Communication](https://jobseveryhour.com/job/associate-regulatory-consultant-hazard-communication-3e/) | Remote, Türkiye | — | 2026-11-25 |
 | **Ncontracts** | [Associate Risk Analyst](https://jobseveryhour.com/job/associate-risk-analyst-ncontracts/) | Remote | $50K - $60K | 2026-11-25 |
 | **Fleetio** | [Associate Customer Support Specialist](https://jobseveryhour.com/job/associate-customer-support-specialist-fleetio/) | Remote - USA, CAN | — | 2026-11-25 |
-| **Sonatype** | [Associate Sales Engineer (Japanese speaking)](https://jobseveryhour.com/job/associate-sales-engineer-sonatype/) | Singapore - Remote | — | 2026-11-25 |
 | **BrightSpring Health Services** | [Junior Marketing Project Coordinator](https://jobseveryhour.com/job/junior-marketing-project-coordinator-brightspring-health-services/) | LOUISVILLE, KY, US · Remote | — | 2026-11-25 |
 | **CrowdStrike** | [Associate Analyst, Falcon Complete (アソシエイトセキュリティアナリスト、リモート可) (Remote, JPN)](https://jobseveryhour.com/job/associate-analyst-falcon-complete-remote-crowdstrike/) | Japan - Remote, Tokyo; Japan - Remote, Nagoya; Japan - Remote, Osaka | — | 2026-11-25 |
 | **Wisepath** | [Associate Financial Advisor](https://jobseveryhour.com/job/associate-financial-advisor-wisepath-16/) | Remote | — | 2026-11-25 |
@@ -308,8 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-2/) | Belgrade, Serbia · Remote | $800 - $1,200 a month |  |
 | **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-3/) | Manila, Philippines · Remote | $800 - $1,200 a month |  |
 | **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-4/) | Quezon City, Philippines · Remote | $800 - $1,200 a month |  |
-| **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-5/) | Iloilo City, Philippines · Remote | $800 - $1,200 a month |  |
-| **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-6/) | Pampanga, Philippines · Remote | $800 - $1,200 a month |  |
 
 ## More
 
