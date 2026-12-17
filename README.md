@@ -2,7 +2,7 @@
 
 Remote jobs for beginners and new grads at companies hiring now, read from employers' own career pages and checked every hour, so every listing is still open.
 
-**1,024 open right now · updated 2026-12-16.** The list below shows the 300 newest. Jobs come from
+**1,026 open right now · updated 2026-12-17.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/remote/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,9 +10,14 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Quora** | [Software Engineer New Grad, Machine Learning Platform - Quora (Remote)](https://jobseveryhour.com/job/software-engineer-new-grad-machine-learning-platform-quora-r-quora/) | Remote - Multiple Locations | $98K - $139K | 2026-12-16 |
 | **saas.group** | [Junior Enterprise Account Manager](https://jobseveryhour.com/job/junior-enterprise-account-manager-saas-group/) | Remote, Europe | — | 2026-12-16 |
+| **Celsius** | [Associate Key Account Manager - Boston, MA](https://jobseveryhour.com/job/associate-key-account-manager-boston-ma-celsius/) | Boston, Massachusetts, United States · Remote | $80K - $95K | 2026-12-16 |
 | **APS Bank** | [APS.109.26 - Junior Accountant](https://jobseveryhour.com/job/aps-109-26-junior-accountant-aps-bank/) | Birkirkara, Eastern Region, Malta · Remote | — |  |
 | **Touch Support** | [Junior IT Support Specialist](https://jobseveryhour.com/job/junior-it-support-specialist-touch-support-9/) | Remote | — |  |
+| **EX Squared** | [Junior Full Stack Developer (.Net + Java + TypeScript)](https://jobseveryhour.com/job/junior-full-stack-developer-net-java-typescript-ex-squared/) | Costa Rica · Remote | — | 2026-12-16 |
+| **EX Squared** | [Junior Full Stack Developer (.Net + Java + TypeScript)](https://jobseveryhour.com/job/junior-full-stack-developer-net-java-typescript-ex-squared-2/) | Brazil · Remote | — | 2026-12-16 |
+| **V4C.ai** | [Associate Data Engineer - Mexico](https://jobseveryhour.com/job/associate-data-engineer-mexico-v4c-ai/) | Mexico · Remote | — | 2026-12-16 |
 | **Ensono** | [Associate Mainframe Systems Programmer - z/OS](https://jobseveryhour.com/job/associate-mainframe-systems-programmer-z-os-ensono/) | Remote - United States | $68K - $97K | 2026-12-15 |
 | **Kyra** | [Junior Product Manager (UK Based)](https://jobseveryhour.com/job/junior-product-manager-uk-based-kyra/) | UK · Remote | — | 2026-12-15 |
 | **Atlassian** | [Analyst Relations Associate, 2027 Graduate U.S.](https://jobseveryhour.com/job/analyst-relations-associate-2027-graduate-u-s-atlassian/) | San Francisco, CA, US · Remote | $88K - $115K | 2026-12-15 |
@@ -305,11 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-87/) | Buffalo, New York, United States · Remote | $65K - $80K | 2026-11-23 |
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-88/) | Durham, North Carolina, United States · Remote | $50K - $70K | 2026-11-23 |
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-89/) | Bismarck, North Dakota, United States · Remote | $50K - $70K | 2026-11-23 |
-| **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-90/) | Toledo, Ohio, United States · Remote | $50K - $70K | 2026-11-23 |
-| **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-91/) | Norman, Oklahoma, United States · Remote | $50K - $70K | 2026-11-23 |
-| **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-92/) | Eugene, Oregon, United States · Remote | $50K - $70K | 2026-11-23 |
-| **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-93/) | Allentown, Pennsylvania, United States · Remote | $50K - $70K | 2026-11-23 |
-| **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-94/) | Warwick, Rhode Island, United States · Remote | $50K - $70K | 2026-11-23 |
 
 ## More
 
