@@ -2,7 +2,7 @@
 
 Remote jobs for beginners and new grads at companies hiring now, read from employers' own career pages and checked every hour, so every listing is still open.
 
-**1,017 open right now · updated 2026-12-17.** The list below shows the 300 newest. Jobs come from
+**1,007 open right now · updated 2026-12-18.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/remote/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,17 +10,24 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| **Flatiron Health** | [Associate, Clinical Content - Flatiron Assist Content](https://jobseveryhour.com/job/associate-clinical-content-flatiron-assist-content-flatiron-health/) | NY office or Remote - US | $108K - $148K | 2026-12-17 |
+| **Oscar Health** | [Associate, Insurance Product Strategy & Innovation](https://jobseveryhour.com/job/associate-insurance-product-strategy-innovation-oscar-health/) | Remote | $109K - $163K | 2026-12-17 |
+| **MKS2 Technologies** | [Jr. Test Engineer (Cloud & Data Systems) (Remote)](https://jobseveryhour.com/job/jr-test-engineer-cloud-data-systems-remote-mks2-technologies/) | Remote | — | 2026-12-17 |
+| **Flatiron Health** | [Associate, Clinical Content - Flatiron Assist Content](https://jobseveryhour.com/job/associate-clinical-content-flatiron-assist-content-flatiron-health/) | Remote - US | $97K - $134K | 2026-12-17 |
+| **MKS2 Technologies** | [Junior DataOps Engineer](https://jobseveryhour.com/job/junior-dataops-engineer-mks2-technologies/) | Remote | — | 2026-12-17 |
+| **Jerry.ai** | [Associate Counsel, Commercial & Regulatory (Growth-stage tech startup)](https://jobseveryhour.com/job/associate-counsel-commercial-regulatory-growth-stage-tech-st-jerry-ai-5/) | Toronto, Ontario · Remote | $105K - $150K | 2026-12-17 |
 | **Eye Security** | [(Junior) Account Executive (m/w/d)](https://jobseveryhour.com/job/junior-account-executive-m-w-d-eye-security/) | Germany · Remote | — | 2026-12-17 |
 | **Momentum Engineering** | [ME00704-Junior Recruiter](https://jobseveryhour.com/job/me00704-junior-recruiter-momentum-engineering/) | Remote (United States) | — | 2026-12-16 |
 | **Murphy Geospatial** | [Junior Legal Counsel](https://jobseveryhour.com/job/junior-legal-counsel-murphy-geospatial/) | United Kingdom · Remote | — | 2026-12-17 |
 | **Spiralyze** | [Project Manager (Early Career, Open to Fresh Grads)](https://jobseveryhour.com/job/project-manager-early-career-open-to-fresh-grads-spiralyze/) | Buenos Aires, Argentina · Remote | — |  |
 | **Spiralyze** | [Project Manager (Early Career, Open to Fresh Grads)](https://jobseveryhour.com/job/project-manager-early-career-open-to-fresh-grads-spiralyze-2/) | Cape Town, South Africa · Remote | — |  |
 | **Spiralyze** | [Project Manager (Early Career, Open to Fresh Grads)](https://jobseveryhour.com/job/project-manager-early-career-open-to-fresh-grads-spiralyze-3/) | Manila · Remote | — |  |
+| **Vero HR Ltd** | [Associate Quality and Compliance](https://jobseveryhour.com/job/associate-quality-and-compliance-vero-hr-ltd/) | Oxford, England, United Kingdom · Remote | — | 2026-12-17 |
+| **DOXA** | [Associate Financial Analyst](https://jobseveryhour.com/job/junior-financial-analyst-doxa/) | Fort Wayne, IN, USA · Remote | — | 2026-12-16 |
 | **Quora** | [Software Engineer New Grad, Machine Learning Platform - Quora (Remote)](https://jobseveryhour.com/job/software-engineer-new-grad-machine-learning-platform-quora-r-quora/) | Remote - Multiple Locations | $98K - $139K | 2026-12-16 |
 | **Adaptive Biotechnologies** | [Associate Counsel](https://jobseveryhour.com/job/associate-counsel-adaptive-biotechnologies/) | Remote (WFH) | $132K - $198K | 2026-12-16 |
 | **GuidePoint Security** | [Associate IGA Engineer (Remote in the US)](https://jobseveryhour.com/job/associate-iga-engineer-remote-in-the-us-guidepoint-security/) | Remote | — | 2026-12-16 |
 | **saas.group** | [Junior Enterprise Account Manager](https://jobseveryhour.com/job/junior-enterprise-account-manager-saas-group/) | Remote, Europe | — | 2026-12-16 |
+| **Command Investigations** | [Surveillance Investigator I - Entry Level](https://jobseveryhour.com/job/surveillance-investigator-i-entry-level-command-investigations-34/) | Brooklyn, NY, USA · Remote | $20 - $25 an hour | 2026-12-15 |
 | **Celsius** | [Associate Key Account Manager - Boston, MA](https://jobseveryhour.com/job/associate-key-account-manager-boston-ma-celsius/) | Boston, Massachusetts, United States · Remote | $80K - $95K | 2026-12-16 |
 | **APS Bank** | [APS.109.26 - Junior Accountant](https://jobseveryhour.com/job/aps-109-26-junior-accountant-aps-bank/) | Birkirkara, Eastern Region, Malta · Remote | — |  |
 | **Touch Support** | [Junior IT Support Specialist](https://jobseveryhour.com/job/junior-it-support-specialist-touch-support-9/) | Remote | — |  |
@@ -50,7 +57,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Boldare** | [Junior IT Recruiter](https://jobseveryhour.com/job/junior-it-recruiter-boldare/) | Gliwice, Poland · Remote | — | 2026-12-14 |
 | **WorkMotion** | [Jr CS Account Manager (German Speaker)](https://jobseveryhour.com/job/jr-cs-account-manager-german-speaker-workmotion/) | Egypt · Remote | €30K | 2026-12-13 |
 | **Crum & Forster** | [Associate Underwriter, Small Business Construction, (2 positions), Remote](https://jobseveryhour.com/job/associate-underwriter-small-business-construction-2-position-crum-forster/) | McKinney, TX, US · Remote | — | 2026-12-13 |
-| **DOXA** | [Junior Financial Analyst](https://jobseveryhour.com/job/junior-financial-analyst-doxa/) | Fort Wayne, IN, USA · Remote | — | 2026-12-11 |
 | **Terac** | [SMB Hiring Managers: Evaluating AI Agents for Junior Roles](https://jobseveryhour.com/job/smb-hiring-managers-evaluating-ai-agents-for-junior-roles-terac/) | United States · Remote | $100 an hour | 2026-12-12 |
 | **SupplyHouse.com** | [Junior Accountant](https://jobseveryhour.com/job/junior-accountant-supplyhouse-com-2/) | Remote, Remote, United States | $64K - $80K | 2026-12-11 |
 | **Bravehealth** | [Associate Therapist (LMSW & LAPC) - Remote](https://jobseveryhour.com/job/associate-therapist-lmsw-lapc-remote-bravehealth-2/) | Georgia · Remote | $60K - $63K | 2026-12-11 |
@@ -121,7 +127,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Everai** | [Junior Performance Marketer (Remote - Malta)](https://jobseveryhour.com/job/junior-performance-marketer-remote-malta-everai/) | Malta · Remote | €37K - €47K | 2026-12-03 |
 | **Everai** | [Junior Performance Marketer (Remote - Romania)](https://jobseveryhour.com/job/junior-performance-marketer-remote-romania-everai/) | Romania · Remote | €37K - €47K | 2026-12-03 |
 | **Databricks** | [Associate Forward Deployed Engineer](https://jobseveryhour.com/job/associate-forward-deployed-engineer-fde-databricks/) | Remote - Brazil; Sao Paulo, Brazil | — | 2026-12-03 |
-| **Jerry.ai** | [Associate Counsel, Commercial & Regulatory (Growth-stage tech startup)](https://jobseveryhour.com/job/associate-counsel-commercial-regulatory-growth-stage-tech-st-jerry-ai-4/) | Toronto, Ontario · Remote | $105K - $150K | 2026-12-03 |
 | **B2spin** | [Junior Accountant](https://jobseveryhour.com/job/junior-accountant-b2spin/) | Philippines · Remote | — | 2026-12-03 |
 | **Panoptyc** | [Product Analyst (Junior)](https://jobseveryhour.com/job/product-analyst-junior-panoptyc/) | Philippines · Remote | — | 2026-12-03 |
 | **Fictiv** | [Associate Talent Business Partner](https://jobseveryhour.com/job/associate-talent-business-partner-fictiv/) | Remote - USA | $75K - $90K | 2026-12-03 |
@@ -130,9 +135,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Mercuryo** | [Associate Counsel, US](https://jobseveryhour.com/job/associate-counsel-us-mercuryo/) | United States · Remote | — | 2026-12-03 |
 | **ICS.AI** | [Associate AI Consultant](https://jobseveryhour.com/job/associate-ai-consultant-ics-ai/) | United Kingdom · Remote | £30K | 2026-12-03 |
 | **Here Now Health** | [Associate Virtual Therapist – Foster-Impacted Youth and Families (Missouri - Remote)](https://jobseveryhour.com/job/associate-virtual-therapist-foster-impacted-youth-and-famili-here-now-health/) | Remote | $52K - $72K | 2026-12-03 |
-| **Owner** | [Associate Onboarding Specialist, Costa Rica](https://jobseveryhour.com/job/associate-onboarding-specialist-costa-rica-owner/) | Remote - Costa Rica | — | 2026-12-02 |
-| **Owner** | [Associate Onboarding Specialist, Mexico](https://jobseveryhour.com/job/associate-onboarding-specialist-mexico-owner/) | Remote - Mexico | — | 2026-12-02 |
-| **Owner** | [Associate Onboarding Specialist, Colombia](https://jobseveryhour.com/job/associate-onboarding-specialist-colombia-owner/) | Remote - Colombia | — | 2026-12-02 |
 | **Tebra** | [Associate Risk Operations Analyst](https://jobseveryhour.com/job/associate-risk-operations-analyst-tebra/) | United States - Remote | $62K - $71K | 2026-12-02 |
 | **Allwyn Corp** | [Junior Accountant](https://jobseveryhour.com/job/junior-accountant-allwyn-corp/) | Allwyn US - Remote | — | 2026-12-02 |
 | **LawVu** | [Junior Systems Engineer](https://jobseveryhour.com/job/junior-systems-engineer-lawvu/) | Wellington, New Zealand (Onsite); Auckland New Zealand (Remote); Tauranga, New Zealand (Onsite) | — | 2026-12-01 |
@@ -140,7 +142,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **REVGEN** | [Entry Level Sales Development Rep - Remote](https://jobseveryhour.com/job/entry-level-sales-development-rep-remote-revgen-2/) | North Carolina, United States · Remote | $42K | 2026-12-02 |
 | **ModMed Technologies** | [Associate Account Executive](https://jobseveryhour.com/job/associate-account-executive-modmed-technologies/) | Remote - USA | — | 2026-12-02 |
 | **Blitt and Gaines PC** | [Associate Attorney](https://jobseveryhour.com/job/associate-attorney-blitt-and-gaines-pc-3/) | Garden City, KS, USA · Remote | $75K - $125K | 2026-12-01 |
-| **Phantom** | [Junior Brand Designer](https://jobseveryhour.com/job/junior-brand-designer-phantom/) | Remote-US | — | 2026-12-01 |
 | **ClearGov** | [Associate Customer Success Manager](https://jobseveryhour.com/job/associate-customer-success-manager-cleargov/) | United States, Remote | $75K - $85K | 2026-12-01 |
 | **Alphalion** | [Jr Accountant LATAM](https://jobseveryhour.com/job/jr-accountant-latam-alphalion/) | Remote | — | 2026-12-01 |
 | **Ruby Labs** | [Junior CRO Manager](https://jobseveryhour.com/job/junior-cro-manager-ruby-labs/) | European Union · Remote | — | 2026-12-01 |
@@ -309,7 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-81/) | Lincoln, Nebraska, United States · Remote | $50K - $75K | 2026-11-23 |
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-82/) | Henderson, Nevada, United States · Remote | $50K - $75K | 2026-11-23 |
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-83/) | Nashua, New Hampshire, United States · Remote | $50K - $75K | 2026-11-23 |
-| **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-84/) | Jersey City, New Jersey, United States · Remote | $50K - $75K | 2026-11-23 |
 
 ## More
 
