@@ -2,7 +2,7 @@
 
 Remote jobs for beginners and new grads at companies hiring now, read from employers' own career pages and checked every hour, so every listing is still open.
 
-**994 open right now · updated 2026-12-19.** The list below shows the 300 newest. Jobs come from
+**989 open right now · updated 2026-12-19.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/remote/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -11,11 +11,16 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
 | **Sonatype** | [Associate Customer Success Manager](https://jobseveryhour.com/job/associate-customer-success-manager-sonatype/) | Colombia - Remote | — | 2026-12-19 |
+| **RxVantage** | [Associate Marketing Manager, Events](https://jobseveryhour.com/job/associate-marketing-manager-events-rxvantage/) | Remote - US | — | 2026-12-18 |
+| **DoorDash USA** | [Associate, Strategy and Operations Fraud](https://jobseveryhour.com/job/associate-strategy-and-operations-fraud-doordash-usa/) | United States - Remote | $75K - $110K | 2026-12-18 |
 | **Olsson** | [Associate Structural Engineer-Federal Engineering & Design](https://jobseveryhour.com/job/associate-structural-engineer-federal-engineering-design-olsson/) | Remote | — | 2026-12-18 |
+| **DoorDash USA** | [Associate Manager, Marketing Data Strategy, Data Platforms & Measurement](https://jobseveryhour.com/job/associate-manager-marketing-data-strategy-data-platforms-mea-doordash-usa/) | Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; Miami, FL; New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA; United States - Remote; Washington D.C. | $109K - $160K | 2026-12-18 |
 | **Olsson** | [Associate Electrical Engineer-Federal Engineering & Design](https://jobseveryhour.com/job/associate-electrical-engineer-federal-engineering-design-olsson-5/) | Remote | — | 2026-12-18 |
+| **DoorDash USA** | [Associate Manager, Marketing Science, Organic Search & AI Discovery](https://jobseveryhour.com/job/associate-manager-marketing-science-organic-search-ai-discov-doordash-usa/) | Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; Miami, FL; New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA; United States - Remote; Washington D.C. | $109K - $160K | 2026-12-18 |
 | **Hirehangar** | [Junior Recruitment Coordinator](https://jobseveryhour.com/job/junior-recruitment-coordinator-hirehangar/) | Nicaragua · Remote | $500 - $700 a month | 2026-12-18 |
 | **DEPT®** | [Associate, Visual Design - Creative - US Remote](https://jobseveryhour.com/job/associate-visual-design-creative-us-remote-dept/) | NY, US, CA, US, IL, US - Remote | $53K - $128K | 2026-12-18 |
 | **VetsEZ** | [Junior ICAM Engineer (Remote Opportunity)](https://jobseveryhour.com/job/junior-icam-engineer-remote-opportunity-vetsez/) | Charleston, South Carolina, United States; Atlanta, Georgia, United States · Remote | — | 2026-12-18 |
+| **American Income Life** | [Entry Level Growth Representative](https://jobseveryhour.com/job/entry-level-growth-representative-american-income-life/) | Georgia, United States · Remote | — | 2026-12-18 |
 | **Junipersquare** | [Associate II, Fund Administration (Core IS)](https://jobseveryhour.com/job/associate-ii-fund-administration-core-is-junipersquare/) | Americas (USA or Canada) · Remote | CA$65K - CA$75K | 2026-12-17 |
 | **Motive** | [Associate Manager, Support Delivery](https://jobseveryhour.com/job/associate-manager-support-delivery-motive/) | Mexico - Remote | — | 2026-12-17 |
 | **MRLP** | [Associate Attorney, Litigation - CA](https://jobseveryhour.com/job/associate-attorney-litigation-ca-mrlp/) | Long Beach, CA, USA · Remote | $100K - $125K | 2026-12-17 |
@@ -305,11 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-72/) | Baton Rouge, Louisiana, United States · Remote | $50K - $75K | 2026-11-23 |
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-73/) | Lewiston, Maine, United States · Remote | $50K - $75K | 2026-11-23 |
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-74/) | Frederick, Maryland, United States · Remote | $50K - $75K | 2026-11-23 |
-| **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-75/) | Worcester, Massachusetts, United States · Remote | $50K - $75K | 2026-11-23 |
-| **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-76/) | Wyoming, Michigan, United States · Remote | $50K - $75K | 2026-11-23 |
-| **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-77/) | Saint Paul, Minnesota, United States · Remote | $50K - $75K | 2026-11-23 |
-| **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-78/) | Gulfport, Mississippi, United States · Remote | $50K - $75K | 2026-11-23 |
-| **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-79/) | Springfield, Missouri, United States · Remote | $50K - $75K | 2026-11-23 |
 
 ## More
 
