@@ -11,6 +11,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
 | **Sonatype** | [Associate Customer Success Manager](https://jobseveryhour.com/job/associate-customer-success-manager-sonatype/) | Colombia - Remote | — | 2026-12-19 |
+| **DeVine Consulting** | [Remote Graduate Instructor, Simulation and Training for Healthcare](https://jobseveryhour.com/job/remote-graduate-instructor-simulation-and-training-for-healt-devine-consulting/) | Remote | $60 - $95 an hour | 2026-12-19 |
 | **RxVantage** | [Associate Marketing Manager, Events](https://jobseveryhour.com/job/associate-marketing-manager-events-rxvantage/) | Remote - US | — | 2026-12-18 |
 | **DoorDash USA** | [Associate, Strategy and Operations Fraud](https://jobseveryhour.com/job/associate-strategy-and-operations-fraud-doordash-usa/) | United States - Remote | $75K - $110K | 2026-12-18 |
 | **Olsson** | [Associate Structural Engineer-Federal Engineering & Design](https://jobseveryhour.com/job/associate-structural-engineer-federal-engineering-design-olsson/) | Remote | — | 2026-12-18 |
@@ -309,7 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-71/) | Lexington, Kentucky, United States · Remote | $50K - $75K | 2026-11-23 |
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-72/) | Baton Rouge, Louisiana, United States · Remote | $50K - $75K | 2026-11-23 |
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-73/) | Lewiston, Maine, United States · Remote | $50K - $75K | 2026-11-23 |
-| **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-74/) | Frederick, Maryland, United States · Remote | $50K - $75K | 2026-11-23 |
 
 ## More
 
