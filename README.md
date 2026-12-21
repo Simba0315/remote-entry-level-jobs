@@ -2,7 +2,7 @@
 
 Remote jobs for beginners and new grads at companies hiring now, read from employers' own career pages and checked every hour, so every listing is still open.
 
-**990 open right now · updated 2026-12-20.** The list below shows the 300 newest. Jobs come from
+**989 open right now · updated 2026-12-21.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/remote/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -41,7 +41,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Spiralyze** | [Project Manager (Early Career, Open to Fresh Grads)](https://jobseveryhour.com/job/project-manager-early-career-open-to-fresh-grads-spiralyze-3/) | Manila · Remote | — |  |
 | **Vero HR Ltd** | [Associate Quality and Compliance](https://jobseveryhour.com/job/associate-quality-and-compliance-vero-hr-ltd/) | Oxford, England, United Kingdom · Remote | — | 2026-12-17 |
 | **Xentity** | [Junior Business Analyst – Aviation Data and Reporting](https://jobseveryhour.com/job/junior-business-analyst-aviation-data-and-reporting-xentity/) | Golden, Colorado, United States · Remote | — | 2026-12-17 |
-| **Touch Support** | [Junior IT Support Specialist](https://jobseveryhour.com/job/junior-it-support-specialist-touch-support-10/) | Remote | — | 2026-12-17 |
 | **barre3** | [Junior Graphic Designer](https://jobseveryhour.com/job/junior-graphic-designer-barre3/) | Portland, Oregon, United States · Remote | — | 2026-12-17 |
 | **DOXA** | [Associate Financial Analyst](https://jobseveryhour.com/job/junior-financial-analyst-doxa/) | Fort Wayne, IN, USA · Remote | — | 2026-12-16 |
 | **Veeva** | [Junior Tech Consultant - Graduate Program](https://jobseveryhour.com/job/junior-tech-consultant-graduate-program-veeva/) | Poland - Warsaw · Remote | — | 2026-12-16 |
@@ -310,6 +309,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-69/) | Cedar Rapids, Iowa, United States · Remote | $50K - $75K | 2026-11-23 |
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-70/) | Overland Park, Kansas, United States · Remote | $50K - $75K | 2026-11-23 |
 | **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-71/) | Lexington, Kentucky, United States · Remote | $50K - $75K | 2026-11-23 |
+| **Gotham Enterprises Ltd** | [Associate Mental Health Counselor](https://jobseveryhour.com/job/associate-mental-health-counselor-gotham-enterprises-ltd-72/) | Baton Rouge, Louisiana, United States · Remote | $50K - $75K | 2026-11-23 |
 
 ## More
 
