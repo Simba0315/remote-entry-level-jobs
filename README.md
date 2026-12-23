@@ -2,7 +2,7 @@
 
 Remote jobs for beginners and new grads at companies hiring now, read from employers' own career pages and checked every hour, so every listing is still open.
 
-**901 open right now · updated 2026-12-23.** The list below shows the 300 newest. Jobs come from
+**891 open right now · updated 2026-12-23.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/remote/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,8 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **CreatorIQ** | [Associate GTM Operations Analyst, Deal Desk](https://jobseveryhour.com/job/associate-gtm-operations-analyst-deal-desk-creatoriq/) | Manila · Remote | — | 2026-12-22 |
+| **Eliza** | [Associate AI Deployment Manager](https://jobseveryhour.com/job/associate-ai-deployment-manager-eliza/) | United States · Remote | — | 2026-12-22 |
 | **Fieldguide** | [Associate Counsel](https://jobseveryhour.com/job/associate-counsel-fieldguide/) | Remote | $140K - $160K | 2026-12-22 |
 | **Conference Catalysts** | [Junior Conference Manager](https://jobseveryhour.com/job/junior-conference-manager-conference-catalysts/) | Remote (Orlando, Florida, US) | $57K | 2026-12-22 |
 | **Aboon** | [Associate Plan Consultant](https://jobseveryhour.com/job/associate-plan-consultant-aboon/) | United States · Remote | $80K - $90K | 2026-12-22 |
@@ -54,7 +56,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Adaptive Biotechnologies** | [Associate Counsel](https://jobseveryhour.com/job/associate-counsel-adaptive-biotechnologies/) | Remote (WFH), United States | $132K - $198K | 2026-12-16 |
 | **GuidePoint Security** | [Associate IGA Engineer (Remote in the US)](https://jobseveryhour.com/job/associate-iga-engineer-remote-in-the-us-guidepoint-security/) | Remote | — | 2026-12-16 |
 | **saas.group** | [Junior Enterprise Account Manager](https://jobseveryhour.com/job/junior-enterprise-account-manager-saas-group/) | Remote, Europe | — | 2026-12-16 |
-| **Command Investigations** | [Surveillance Investigator I - Entry Level](https://jobseveryhour.com/job/surveillance-investigator-i-entry-level-command-investigations-34/) | Brooklyn, NY, USA · Remote | $20 - $25 an hour | 2026-12-15 |
 | **Celsius** | [Associate Key Account Manager - Boston, MA](https://jobseveryhour.com/job/associate-key-account-manager-boston-ma-celsius/) | Boston, Massachusetts, United States · Remote | $80K - $95K | 2026-12-16 |
 | **APS Bank** | [APS.109.26 - Junior Accountant](https://jobseveryhour.com/job/aps-109-26-junior-accountant-aps-bank/) | Birkirkara, Eastern Region, Malta · Remote | — |  |
 | **Touch Support** | [Junior IT Support Specialist](https://jobseveryhour.com/job/junior-it-support-specialist-touch-support-9/) | Remote | — |  |
@@ -132,7 +133,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Hadley Designs** | [Junior Product Illustrator](https://jobseveryhour.com/job/junior-product-illustrator-hadley-designs-2/) | Philippines · Remote | — | 2026-12-04 |
 | **Xcellent Technology Solutions** | [GIS Specialist - Entry Level](https://jobseveryhour.com/job/gis-specialist-entry-level-xcellent-technology-solutions/) | Remote | $38K - $40K | 2026-12-04 |
 | **Teladoc Health** | [Junior EPM Engineer](https://jobseveryhour.com/job/junior-epm-engineer-teladoc-health/) | IND - Hyderabad - Remote, India | — | 2026-12-04 |
-| **Cardless** | [Customer Support Team Member (New Grad)](https://jobseveryhour.com/job/customer-support-team-member-new-grad-cardless/) | Remote (USA) | $28 an hour | 2026-12-03 |
 | **EverAI** | [Junior Performance Marketer (Remote - Ukraine)](https://jobseveryhour.com/job/junior-performance-marketer-remote-ukraine-everai/) | Ukraine · Remote | €37K - €47K | 2026-12-03 |
 | **EverAI** | [Junior Performance Marketer (Remote - Greece)](https://jobseveryhour.com/job/junior-performance-marketer-remote-greece-everai/) | Greece · Remote | €37K - €47K | 2026-12-03 |
 | **EverAI** | [Junior Performance Marketer (Remote - Poland)](https://jobseveryhour.com/job/junior-performance-marketer-remote-poland-everai/) | Poland · Remote | €37K - €47K | 2026-12-03 |
