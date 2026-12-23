@@ -2,7 +2,7 @@
 
 Remote jobs for beginners and new grads at companies hiring now, read from employers' own career pages and checked every hour, so every listing is still open.
 
-**904 open right now · updated 2026-12-22.** The list below shows the 300 newest. Jobs come from
+**901 open right now · updated 2026-12-23.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/remote/entry-level/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,8 +10,13 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| **Command Investigations** | [Surveillance Investigator I - Entry Level](https://jobseveryhour.com/job/surveillance-investigator-i-entry-level-command-investigations-38/) | Houston, TX, USA · Remote | $18 - $20 an hour | 2026-12-21 |
-| **Command Investigations** | [Surveillance Investigator I - Entry Level](https://jobseveryhour.com/job/surveillance-investigator-i-entry-level-command-investigations-39/) | Houston, TX, USA · Remote | $20 - $25 an hour | 2026-12-21 |
+| **Fieldguide** | [Associate Counsel](https://jobseveryhour.com/job/associate-counsel-fieldguide/) | Remote | $140K - $160K | 2026-12-22 |
+| **Conference Catalysts** | [Junior Conference Manager](https://jobseveryhour.com/job/junior-conference-manager-conference-catalysts/) | Remote (Orlando, Florida, US) | $57K | 2026-12-22 |
+| **Aboon** | [Associate Plan Consultant](https://jobseveryhour.com/job/associate-plan-consultant-aboon/) | United States · Remote | $80K - $90K | 2026-12-22 |
+| **Valsoft Corporation** | [Junior System Administrator](https://jobseveryhour.com/job/junior-system-administrator-valsoft-corporation-2/) | United Kingdom · Remote | — | 2026-12-22 |
+| **Panda Technology** | [Service Desk Technician (Entry-Level, Remote)](https://jobseveryhour.com/job/service-desk-technician-entry-level-remote-panda-technology/) | Bulgaria · Remote | — | 2026-12-22 |
+| **ConsumerAffairs** | [Jr. Content Operations Associate - CONTRACT](https://jobseveryhour.com/job/jr-content-operations-associate-contract-consumeraffairs/) | United States · Remote | — | 2026-12-22 |
+| **iGaming Idol** | [Junior Conference Producer](https://jobseveryhour.com/job/junior-conference-producer-igaming-idol/) | Remote | — | 2026-12-22 |
 | **Jerry.ai** | [Associate Counsel, Commercial & Regulatory (Growth-stage tech startup)](https://jobseveryhour.com/job/associate-counsel-commercial-regulatory-growth-stage-tech-st-jerry-ai-6/) | Toronto, Ontario · Remote | US$105K - US$150K | 2026-12-21 |
 | **C5MI Insight** | [Junior RTLS Engineer](https://jobseveryhour.com/job/junior-rtls-engineer-c5mi-insight/) | Remote - United States | $97K - $115K | 2026-12-21 |
 | **Valatam** | [Jr. Operations Assistant (Fully Remote, Bilingual)](https://jobseveryhour.com/job/jr-operations-assistant-fully-remote-bilingual-valatam/) | Ecuador · Remote | — | 2026-12-21 |
@@ -123,7 +128,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Two Chairs** | [Associate People Business Partner](https://jobseveryhour.com/job/associate-people-business-partner-two-chairs/) | Remote, United States | $82K - $95K | 2026-12-04 |
 | **Dudek** | [As-Needed Field Biologist - Junior Botanist](https://jobseveryhour.com/job/as-needed-field-biologist-junior-botanist-dudek-2/) | California, United States · Remote | $25 - $30 an hour | 2026-12-04 |
 | **Atlassian** | [AI Product Marketing Manager - MBA, 2027 Graduate U.S.](https://jobseveryhour.com/job/ai-product-marketing-manager-mba-2027-graduate-u-s-atlassian/) | San Francisco, CA, US · Remote | $109K - $142K | 2026-12-04 |
-| **Enveritas** | [Junior Data Analyst – Latin America](https://jobseveryhour.com/job/junior-data-analyst-latin-america-enveritas/) | Global - Remote Work, United States | — | 2026-12-03 |
 | **Hadley Designs** | [Junior Product Illustrator](https://jobseveryhour.com/job/junior-product-illustrator-hadley-designs/) | United States · Remote | — | 2026-12-04 |
 | **Hadley Designs** | [Junior Product Illustrator](https://jobseveryhour.com/job/junior-product-illustrator-hadley-designs-2/) | Philippines · Remote | — | 2026-12-04 |
 | **Xcellent Technology Solutions** | [GIS Specialist - Entry Level](https://jobseveryhour.com/job/gis-specialist-entry-level-xcellent-technology-solutions/) | Remote | $38K - $40K | 2026-12-04 |
@@ -306,10 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **The Violand Agency** | [(Katie hiring manager) Remote Entry Level Sales Manager](https://jobseveryhour.com/job/katie-hiring-manager-remote-entry-level-sales-manager-the-violand-agency/) | Remote | — |  |
 | **Thequantiumgroup** | [2024 Graduate Data Engineer](https://jobseveryhour.com/job/2024-graduate-data-engineer-thequantiumgroup/) | Manchester, England, United Kingdom · Remote | — |  |
 | **87seconds** | [Junior Product Owner M/F](https://jobseveryhour.com/job/junior-product-owner-m-f-87seconds/) | Levallois-Perret, Île-de-France, France · Remote | — |  |
-| **87seconds** | [Digital Project Manager I (Entry-Level)](https://jobseveryhour.com/job/digital-project-manager-i-entry-level-87seconds/) | Makati, Metro Manila, Philippines · Remote | — |  |
-| **Sun King** | [Associate Product Manager](https://jobseveryhour.com/job/associate-product-manager-sun-king/) | New Delhi, Delhi · Remote | — |  |
-| **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze/) | Cape Town, South Africa · Remote | $800 - $1,200 a month |  |
-| **Spiralyze** | [Junior Analytics Specialist](https://jobseveryhour.com/job/junior-analytics-specialist-spiralyze-2/) | Belgrade, Serbia · Remote | $800 - $1,200 a month |  |
 
 ## More
 
