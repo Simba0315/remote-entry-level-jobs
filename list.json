@@ -1,6 +1,6 @@
 {
  "title": "Remote Entry-Level Jobs (updated daily)",
- "intro": "Remote jobs for beginners and new grads at companies hiring now, read from employers' own career pages and checked every hour, so every listing is still open.",
+ "intro": "Work-from-home jobs for beginners and new grads at companies hiring now. Check each one for the states, countries or time zones it accepts.",
  "feed": "https://jobseveryhour.com/api/v1/lists/remote-entry-level.json",
  "page": "https://jobseveryhour.com/remote/entry-level/",
  "more": [
@@ -37,5 +37,32 @@
    "https://jobseveryhour.com/with-salary/"
   ]
  ],
- "repo": "Simba0315/remote-entry-level-jobs"
+ "repo": "Simba0315/remote-entry-level-jobs",
+ "fields": [
+  [
+   "Customer service and support",
+   "customer|support|service rep|call cent|contact cent|help ?desk|client (?:service|care)|chat"
+  ],
+  [
+   "Sales",
+   "sales|business development|\\bsdr\\b|\\bbdr\\b|account (?:exec|manag|rep)|insurance|lead gen|appointment"
+  ],
+  [
+   "Data entry, office and operations",
+   "data entry|admin|assistant|clerk|coordinator|operations|processor|scheduler|billing|payroll|account(?:ing|ant)|claims|bookkeep|recruit|\\bhr\\b"
+  ],
+  [
+   "Healthcare",
+   "medical|health|nurse|clinic|patient|therap|coder|pharmac|counsel"
+  ],
+  [
+   "Tech and data",
+   "software|engineer|developer|data|analyst|\\bit\\b|\\bai\\b|\\bqa\\b|security|research"
+  ],
+  [
+   "Marketing, writing and design",
+   "marketing|content|writer|social|design|editor|\\bseo\\b|media|creative|translat|transcri"
+  ]
+ ],
+ "rest": "Other remote jobs"
 }
