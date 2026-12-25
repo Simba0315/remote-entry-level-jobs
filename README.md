@@ -2,7 +2,7 @@
 
 Work-from-home jobs for beginners and new grads at companies hiring now. Check each one for the states, countries or time zones it accepts.
 
-**924 open · 597 of the newest below · updated December 25, 2026**
+**925 open · 598 of the newest below · updated December 25, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/remote/entry-level/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -19,7 +19,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | [Healthcare](#healthcare) | 31 |
 | [Tech and data](#tech-and-data) | 151 |
 | [Marketing, writing and design](#marketing-writing-and-design) | 48 |
-| [Other remote jobs](#other-remote-jobs) | 192 |
+| [Other remote jobs](#other-remote-jobs) | 193 |
 
 ## Customer service and support
 
@@ -480,6 +480,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Panda Technology** | [Service Desk Technician (Entry-Level, Remote)](https://jobseveryhour.com/job/service-desk-technician-entry-level-remote-panda-technology/) | Bulgaria · Remote | — | Dec 22 | <a href="https://pandatechnology.bamboohr.com/careers/35" rel="nofollow">Apply</a> |
 | **iGaming Idol** | [Junior Conference Producer](https://jobseveryhour.com/job/junior-conference-producer-igaming-idol/) | Remote | — | Dec 22 | <a href="https://igamingidol.bamboohr.com/careers/108" rel="nofollow">Apply</a> |
 | **Gen3 Marketing** | [Associate Affiliate Manager - FinServ](https://jobseveryhour.com/job/associate-affiliate-manager-finserv-gen3-marketing/) | Remote, United States | — | Dec 21 | <a href="https://gen3marketingllc.applytojob.com/apply/EQhybm6ADS/Associate-Affiliate-Manager-FinServ" rel="nofollow">Apply</a> |
+| **Humana** | [Associate Actuary - SPA Rx](https://jobseveryhour.com/job/associate-actuary-spa-rx-humana/) | Remote, Nationwide | $107K - $147K | Dec 21 | <a href="https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Associate-Actuary---SPA-Rx_R-435175" rel="nofollow">Apply</a> |
 | **Meridian International Center** | [Associate, Center for Culture & Sport Diplomacy](https://jobseveryhour.com/job/associate-center-for-culture-sport-diplomacy-meridian-international-center/) | Washington, DC, USA · Remote | $21.71 an hour | Dec 17 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4680152" rel="nofollow">Apply</a> |
 | **American Income Life** | [Entry Level Growth Representative](https://jobseveryhour.com/job/entry-level-growth-representative-american-income-life/) | Georgia, United States · Remote | — | Dec 18 | <a href="https://apply.workable.com/j/5A3D0EE9E5" rel="nofollow">Apply</a> |
 | **Otis** | [Apprentice](https://jobseveryhour.com/job/apprentice-otis-2/) | Wester Region - 9th Floor, Magnus Tower, Mindspace, Link Road, Malad (West), MUMBAI-400064, India · Remote | — | Dec 18 | <a href="https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway/job/Wester-Region---9th-Floor-Magnus-Tower-Mindspace-Link-Road-Malad-West-MUMBAI-400064-India/Apprentice_20165656" rel="nofollow">Apply</a> |
