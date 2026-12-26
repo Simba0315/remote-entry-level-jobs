@@ -2,7 +2,7 @@
 
 Work-from-home jobs for beginners and new grads at companies hiring now. Check each one for the states, countries or time zones it accepts.
 
-**925 open · 598 of the newest below · updated December 25, 2026**
+**925 open · 598 of the newest below · updated December 26, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/remote/entry-level/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
