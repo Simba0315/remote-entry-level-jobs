@@ -2,7 +2,7 @@
 
 Work-from-home jobs for beginners and new grads at companies hiring now. Check each one for the states, countries or time zones it accepts.
 
-**897 open · 583 of the newest below · updated December 30, 2026**
+**897 open · 582 of the newest below · updated December 30, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/remote/entry-level/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -14,10 +14,10 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | Section | Jobs |
 | --- | --- |
 | [Customer service and support](#customer-service-and-support) | 30 |
-| [Sales](#sales) | 75 |
-| [Data entry, office and operations](#data-entry-office-and-operations) | 70 |
+| [Sales](#sales) | 76 |
+| [Data entry, office and operations](#data-entry-office-and-operations) | 69 |
 | [Healthcare](#healthcare) | 31 |
-| [Tech and data](#tech-and-data) | 145 |
+| [Tech and data](#tech-and-data) | 144 |
 | [Marketing, writing and design](#marketing-writing-and-design) | 47 |
 | [Other remote jobs](#other-remote-jobs) | 185 |
 
@@ -64,12 +64,12 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | --- | --- | --- | --- | --- | --- |
 | **American Income Life** | [Sales Manager - Entry Level Leadership](https://jobseveryhour.com/job/sales-manager-entry-level-leadership-american-income-life-6/) | Charlotte, North Carolina, United States · Remote | — | Dec 29 | <a href="https://apply.workable.com/j/0100B3138C" rel="nofollow">Apply</a> |
 | **American Income Life** | [RECENT GRADS -Entry Level Sales Representative](https://jobseveryhour.com/job/recent-grads-entry-level-sales-representative-american-income-life-6/) | Massachusetts, United States · Remote | — | Dec 29 | <a href="https://apply.workable.com/j/333ECC94CF" rel="nofollow">Apply</a> |
+| **VivSoft Technologies** | [Junior Salesforce Developer](https://jobseveryhour.com/job/junior-salesforce-developer-vivsoft-technologies/) | Remote | $90K - $110K | Dec 29 | <a href="https://vivsofttechnologiesfa.applytojob.com/apply/IgB6hQwXsr/Junior-Salesforce-Developer" rel="nofollow">Apply</a> |
 | **Clean Energy Services** | [Junior Account Manager](https://jobseveryhour.com/job/junior-account-manager-clean-energy-services/) | Houston, TX; Remote (United States); Nashville, TN | — | Dec 28 | <a href="https://ats.rippling.com/clean-energy-services-careers/jobs/db67627e-d283-4b40-b7f0-284ba495a847" rel="nofollow">Apply</a> |
 | **Garland Industries** | [United States Sales Apprentice](https://jobseveryhour.com/job/united-states-sales-apprentice-garland-industries/) | Remote | $50K |  | <a href="https://garlandindustriesinc.applytojob.com/apply/iSsxNtoneH/United-States-Sales-Apprentice" rel="nofollow">Apply</a> |
 | **First American’s** | [Associate Account Manager](https://jobseveryhour.com/job/associate-account-manager-first-american-s/) | Remote, California, United States | $26.88 - $35.82 an hour | Dec 18 | <a href="https://firstam.wd1.myworkdayjobs.com/firstamericancareers/job/USA-California-Remote/Associate-Account-Manager_R059972" rel="nofollow">Apply</a> |
 | **Corcym** | [Associate Sales Representative (Medical Device), San Francisco, USA](https://jobseveryhour.com/job/associate-sales-representative-medical-device-san-francisco-corcym/) | San Francisco, California, United States · Remote | $78K - $90K | Dec 15 | <a href="https://corcym.bamboohr.com/careers/142" rel="nofollow">Apply</a> |
 | **Baxter** | [Associate Sales Representative, Acute Care (Atlanta Territory)](https://jobseveryhour.com/job/associate-sales-representative-acute-care-atlanta-territory-baxter/) | Atlanta, GA (remote), United States of America | $54K - $74K | Dec 15 | <a href="https://baxter.wd1.myworkdayjobs.com/baxter/job/Atlanta-GA-remote/Associate-Sales-Representative--Acute-Care--Atlanta-Territory-_JR-214572" rel="nofollow">Apply</a> |
-| **WorkMotion** | [Jr CS Account Manager (German Speaker)](https://jobseveryhour.com/job/jr-cs-account-manager-german-speaker-workmotion/) | Egypt · Remote | €30K | Dec 13 | <a href="https://apply.workable.com/j/9A8A8C8E39" rel="nofollow">Apply</a> |
 | **HealthVerity** | [Associate Account Executive, Commercial Accounts](https://jobseveryhour.com/job/associate-account-executive-commercial-accounts-healthverity/) | Remote | $75K - $95K | Dec 9 | <a href="https://healthverity.com/careers/jobs/?gh_jid=5507414008" rel="nofollow">Apply</a> |
 | **Centroid Systems** | [Junior Salesforce Administrator](https://jobseveryhour.com/job/junior-salesforce-administrator-centroid-systems/) | Troy, MI · Remote | — | Dec 10 | <a href="https://centroid.applytojob.com/apply/J1TBVvyQV5/Junior-Salesforce-Administrator" rel="nofollow">Apply</a> |
 | **Workiva** | [Associate Account Executive - Corporate Commercial Expansions](https://jobseveryhour.com/job/associate-account-executive-corporate-commercial-expansions-workiva/) | USA - Remote | $136K - $220K | Dec 10 | <a href="https://workiva.wd503.myworkdayjobs.com/careers/job/USA---Remote/Associate-Account-Executive---Corporate-Commercial-Expansions_R12926" rel="nofollow">Apply</a> |
@@ -98,6 +98,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Aveni** | [Associate Enterprise Account Executive](https://jobseveryhour.com/job/associate-enterprise-account-executive-aveni/) | United Kingdom · Remote | — | Oct 27 | <a href="https://jobs.ashbyhq.com/aveni/dd110511-24da-417b-846a-5c465d306783" rel="nofollow">Apply</a> |
 | **LINGUALINX** | [Junior Government Account Executive](https://jobseveryhour.com/job/junior-government-account-executive-lingualinx/) | Albany, NY, USA · Remote | — | Oct 23 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4610387" rel="nofollow">Apply</a> |
 | **UiPath** | [Associate Sales Representative - Federal Civilian](https://jobseveryhour.com/job/associate-sales-representative-federal-civilian-uipath/) | Remote-Maryland | $78K - $90K | Oct 22 | <a href="https://jobs.ashbyhq.com/uipath/153746e3-5302-4163-8f53-8550d9a15fc9" rel="nofollow">Apply</a> |
+| **Höganäs** | [Associate Sales Manager](https://jobseveryhour.com/job/associate-sales-manager-h-gan-s-brasil-ltda/) | Remote - US | — | Oct 19 | <a href="https://hoganas.wd3.myworkdayjobs.com/Careers/job/Remote---US/Associate-Sales-Manager_JR1344" rel="nofollow">Apply</a> |
 | **AlphaSense** | [Associate Account Executive, Strategics](https://jobseveryhour.com/job/associate-account-executive-strategics-alphasense/) | New York, New York, United States; Remote - United States | $79K - $109K | Oct 15 | <a href="https://job-boards.greenhouse.io/alphasense/jobs/8893506002" rel="nofollow">Apply</a> |
 | **Armstrong Fluid Technology** | [Armstrong Graduate Development Program –Technical Sales & Application Engineering Stream](https://jobseveryhour.com/job/armstrong-graduate-development-program-technical-sales-appli-armstrong-fluid-technology-2/) | Calgary, Alberta, Canada · Remote | CA$60K - CA$65K | Oct 1 | <a href="https://armstrongfluidtechnology.bamboohr.com/careers/1034" rel="nofollow">Apply</a> |
 | **MRO** | [Associate Salesforce Administrator](https://jobseveryhour.com/job/associate-salesforce-administrator-mro/) | Remote, US | $30 - $40 an hour | Dec 11 | <a href="https://careers-mrocorp.icims.com/jobs/3139/associate-salesforce-administrator/job" rel="nofollow">Apply</a> |
@@ -147,7 +148,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Fresh Prints** | [Influencer Marketing Coordinator (Jr. Associate)](https://jobseveryhour.com/job/influencer-marketing-coordinator-jr-associate-fresh-prints/) | The Philippines (Remote) | — | Dec 28 | <a href="https://job-boards.greenhouse.io/freshprints/jobs/6306904004" rel="nofollow">Apply</a> |
 | **Balfour** | [Trainee Photographers & Assistants](https://jobseveryhour.com/job/trainee-photographers-assistants-balfour-11/) | Columbia, Missouri, United States · Remote · and 2 more | — | Dec 28 | <a href="https://balfour.bamboohr.com/careers/502" rel="nofollow">Apply</a> |
 | **Balfour** | [Trainee Photographers & Assistants Needed](https://jobseveryhour.com/job/trainee-photographers-assistants-needed-balfour/) | New Orleans, Louisiana, United States · Remote | — | Dec 23 | <a href="https://balfour.bamboohr.com/careers/500" rel="nofollow">Apply</a> |
-| **CreatorIQ** | [Associate GTM Operations Analyst, Deal Desk](https://jobseveryhour.com/job/associate-gtm-operations-analyst-deal-desk-creatoriq/) | Manila · Remote | — | Dec 22 | <a href="https://jobs.ashbyhq.com/creatoriq/923eeae7-598b-44ea-a201-442196a6bbb2" rel="nofollow">Apply</a> |
 | **Valsoft Corporation** | [Junior System Administrator](https://jobseveryhour.com/job/junior-system-administrator-valsoft-corporation-2/) | United Kingdom · Remote | — | Dec 22 | <a href="https://apply.workable.com/j/74F8788469" rel="nofollow">Apply</a> |
 | **ConsumerAffairs** | [Jr. Content Operations Associate - CONTRACT](https://jobseveryhour.com/job/jr-content-operations-associate-contract-consumeraffairs/) | United States · Remote | — | Dec 22 | <a href="https://apply.workable.com/j/3E3ADBC4B4" rel="nofollow">Apply</a> |
 | **FamFluence** | [Associate Talent Coordinator (Influencer Marketing)](https://jobseveryhour.com/job/associate-talent-coordinator-influencer-marketing-famfluence/) | Remote | $40K - $48K | Dec 21 | <a href="https://famfluence.applytojob.com/apply/KHMGIsrEAC/Associate-Talent-Coordinator-Influencer-Marketing" rel="nofollow">Apply</a> |
@@ -221,7 +221,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| **GE HealthCare** | [Biomedical Equipment Technician Apprentice](https://jobseveryhour.com/job/biomedical-equipment-technician-apprentice-ge-healthcare-2/) | Remote, Georgia · and 4 more | — | Dec 29 | <a href="https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice_R4051029" rel="nofollow">Apply</a> |
+| **GE HealthCare** | [Biomedical Equipment Technician Apprentice](https://jobseveryhour.com/job/biomedical-equipment-technician-apprentice-ge-healthcare-2/) | Remote, Georgia · and 5 more | — | Dec 29 | <a href="https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice_R4051029" rel="nofollow">Apply</a> |
 | **Fortrea** | [Associate Clinical Data Manager (Sponsor-Dedicated)](https://jobseveryhour.com/job/associate-clinical-data-manager-sponsor-dedicated-fortrea/) | San Jose; Bogotà; Remote Colombia | — | Dec 19 | <a href="https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/San-Jose/Associate-Clinical-Data-Manager--Sponsor-Dedicated-_267513" rel="nofollow">Apply</a> |
 | **GeneDx** | [Associate Clinical Service Liaison](https://jobseveryhour.com/job/external-genedx/) | Remote | $88K - $92K | Dec 18 | <a href="https://genedx.com/careers/openings?gh_jid=4765736005" rel="nofollow">Apply</a> |
 | **GE HealthCare** | [Biomedical Equipment Technician Apprentice - Roseville, CA](https://jobseveryhour.com/job/biomedical-equipment-technician-apprentice-roseville-ca-ge-healthcare/) | Remote, California, United States of America | $47K - $70K | Dec 18 | <a href="https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice---Roseville--CA_R4051405" rel="nofollow">Apply</a> |
@@ -334,7 +334,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Bask Health** | [Frontend Engineer, New Grad](https://jobseveryhour.com/job/frontend-engineer-new-grad-bask-health/) | Egypt · Remote | — | Nov 12 | <a href="https://apply.workable.com/j/95FB1074E4" rel="nofollow">Apply</a> |
 | **Bask Health** | [Junior Applied AI Engineer](https://jobseveryhour.com/job/junior-applied-ai-engineer-bask-health/) | Argentina · Remote | — | Nov 12 | <a href="https://apply.workable.com/j/B5B71C8A22" rel="nofollow">Apply</a> |
 | **Bask Health** | [Junior Design Engineer](https://jobseveryhour.com/job/junior-design-engineer-bask-health/) | Brazil · Remote | — | Nov 12 | <a href="https://apply.workable.com/j/E8EA53DF48" rel="nofollow">Apply</a> |
-| **VivSoft Technologies** | [Junior Grants Analyst](https://jobseveryhour.com/job/junior-grants-analyst-vivsoft-technologies/) | Remote | $65K - $75K | Nov 10 | <a href="https://vivsofttechnologiesfa.applytojob.com/apply/OEfwEXVwgN/Junior-Grants-Analyst" rel="nofollow">Apply</a> |
 | **AJAIA** | [Junior AI Engineer](https://jobseveryhour.com/job/junior-ai-engineer-ajaia/) | New York, New York, United States · Remote | — | Nov 9 | <a href="https://apply.workable.com/j/E67B131489" rel="nofollow">Apply</a> |
 | **Improvado** | [Junior Analyst](https://jobseveryhour.com/job/junior-analyst-improvado/) | Remote | — | Nov 9 | <a href="https://improvado.applytojob.com/apply/T0rYDrhiDU/Junior-Analyst" rel="nofollow">Apply</a> |
 | **Claritas Rx** | [Associate Business Analyst](https://jobseveryhour.com/job/associate-business-analyst-claritas-rx/) | United States · Remote | $60K - $70K | Nov 6 | <a href="https://apply.workable.com/j/B189E68843" rel="nofollow">Apply</a> |
